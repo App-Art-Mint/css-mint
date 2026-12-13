@@ -170,6 +170,10 @@
 		overflow: hidden;
 		z-index: 10;
 
+		&:has(#{class(dropdown)}) {
+			overflow: visible;
+		}
+
 		& > * {
 			margin-top: 0;
 			margin-bottom: 0;
